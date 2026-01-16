@@ -40,8 +40,10 @@ h3{
 body{
 	background-color: #efdeca;
 	color: inherit;
+
 }
-a { color: inherit; }
+a { color: inherit; 
+}
 
 h1, h2{
 	 color: rgba(138, 190, 238, 0.922);
@@ -87,6 +89,11 @@ nav {
 	margin-bottom: 3rem;
 }
 
+main{
+	display: flex;
+	flex-direction: column;
+}
+
 video{
 	width: 30vh;
 }
@@ -94,6 +101,11 @@ video{
 img{
 	width: 40vh;
 	padding-right: 3rem;
+}
+
+.video{
+	display: flex;
+	gap: 3em;
 }
 
 
