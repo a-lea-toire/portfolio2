@@ -1,0 +1,180 @@
+ /* - - - - - - - - - - - - - - - -  - - - */
+/* - - IMPORT - - - - - - - - - - - */
+@import url("reset.css");
+@import url("utility.css");
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* - - - - - - - - - - - - - - - -  - - - */
+/* - - TYPOGRAPHIE - - - - - - - - - - - */
+
+html{
+	font-family: "Public Sans", sans-serif;}
+
+h1{
+	font-size: 12vw;
+	text-align: left;
+	line-height: 1em;
+}
+
+h2{
+	font-size: 6vw;
+	text-align: left;
+	line-height: 1em;
+}
+
+h3{
+	margin-top: 1rem;
+}
+.sous-titre{
+	text-align: left;
+	font-size: 3vw;
+	margin-top: 0.5em;
+}
+
+
+
+/* - - - - - - - - - - - - - - - -  - - - */
+/* - - COLOR - - - - - - - - - - - */
+body{
+	background-color: #efdeca;
+	color: inherit;
+}
+a { color: inherit; }
+
+h1, h2{
+	 color: rgba(138, 190, 238, 0.922);
+}
+
+
+
+
+/* - - - - - - - - - - - - - - - -  - - - */
+/* - - UI/UX - - - - - - - - - - - */
+html{
+	scroll-behavior: smooth;
+}
+
+*:has(.topNav){ position: relative}
+a.topNav{
+	font-size: 1rem;
+	position: absolute;
+	right: 2rem;
+}
+
+nav {
+	position:sticky;
+	top:0;
+	z-index: 99;
+}
+
+ 
+
+/* - - - - - - - - - - - - - - - -  - - - */
+/* - - MISE EN PAGE - - - - - - - - - - - */
+
+header .hero {
+	height: calc(100vh- 3rem);
+	margin-left: 3rem;
+}
+
+nav {
+	height: 3rem;
+	justify-content: left;
+	margin-top: 1em;
+	margin-left: 1.5em;
+	margin-bottom: 3rem;
+}
+
+video{
+	width: 30vh;
+}
+
+img{
+	width: 40vh;
+	padding-right: 3rem;
+}
+
+
+
+
+#caption{
+	font-size: 1.4rem;
+	margin-top: 1rem;
+}
+
+
+section{
+	padding-left: 3rem;
+	min-height: 80vh;
+	margin-bottom: 8vh;
+}
+
+
+section div {
+	margin-top: 2rem;
+}
+
+
+
+ /* - - - - - - - - - - - - - - - -  - - - */
+/* - - MODULES - - - - - - - - - - - */
+
+nav{
+	display:flex;
+	width: 100%;
+}
+
+nav a {
+	padding: 1.5rem;
+	font-size: 20px;
+}
+
+nav a:hover{
+	background-color: rgba(1, 97, 166, 0.603);
+	padding: 1%;
+
+}
+
+
+
+
+/* .hero */
+
+.hero{
+	position: relative;
+
+	display: flex;
+	justify-content: flex-start;
+	align-items: flex-start;
+	flex-direction: column;
+}
+
+
+
+.hero.image{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+.hero .image img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hero .texte {
+	
+	z-index: 2;
+
+}
+
+.gallery{
+	display: grid;
+	gap: 1rem;
+	grid-template: repeat( auto-fill, minmax(min(15rem, 100%) ,1fr) );
+	grid-auto-rows: 1fr;
+}

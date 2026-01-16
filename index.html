@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Lea</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<script src="https://unpkg.com/@sidsbrmnn/scrollspy@1.x/dist/scrollspy.min.js"></script>
+	<!-- <script src="/path/to/dist/scrollspy.min.js"></script> -->
+	<script>
+    window.onload = function () {
+        scrollSpy('#navMain', {
+            sectionSelector: 'section',
+            targetSelector: '.nav-link',
+            offset: 100
+        });
+    }
+
+</script>
+
+
+	<header id="top">
+
+		<div class="hero">
+
+			<div class="titre">
+				<h1>Léa </h1>
+				<h1>Leguizamon</h1>
+				<p class="sous-titre">Portfolio</p>
+			</div> <!-- texte -->
+		</div> <!-- .hero -->
+	
+		
+	</header>
+	
+	<nav>
+			<!-- Lea Leguizamon:  -->
+			<a href="#Vidéo">Vidéo</a>
+			<a href="#Photographie">Photographie</a>
+			<a href="#Animation">Animation</a>
+		</nav>
+
+	<main>
+
+		<section id="Vidéo">
+			<h2>Vidéo
+				<a href="#top" class="topNav">↑</a></h2>
+				
+				<div class="video">
+				<a href="urban.block.html"><video class="ub" src="http://75.119.143.197/videos/06.09.25_varsity_cours3%20copie.mov" autoplay muted></video></a>
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/qCjjViESack?si=g9NDjgiDQAI6DtHM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+				
+		</section>
+
+		<section id="Photographie">
+			<h2>Photographie
+				<a href="#top" class="topNav">↑</a>
+			</h2>
+			
+			<div class="gallery">
+				<a class="" href="abstract.architecture.html">	<img src="img/architecture abstrait/0V5A0422.jpg" alt="abstract architecture">	</a>
+				<a class="" href="sous.exposition.html">		<img src="img/sous_expo/0T7A8924-Edit.jpeg"alt="sur exposition">				</a>
+				<a class="" href="petite.profondeur.html">		<img src="img/petite_profondeur/0T7A8826.jpeg"alt="petite profondeur">			</a>
+			</div>
+		</section>
+		<!-- /#Photographie -->
+
+		<section id="Bravo">
+			<h1>Bravo
+				<a href="#top" class="topNav">↑</a>
+			</h1>
+
+			<div class="gallery">
+				<div>
+					<a href="contenu/photo/nice copie.jpg"data-lightbox="bravo">
+						<img src="contenu/photo/nice copie.jpg" alt="">
+					</a>
+				</div>
+
+				<div>
+					<a href="contenu/photo/nice copie.jpg"data-lightbox="bravo">
+						<img src="contenu/photo/nice copie.jpg" alt="">
+					</a>
+				</div>
+				
+				<div>
+					<a href="contenu/photo/nice copie.jpg"data-lightbox="bravo">
+						<img src="contenu/photo/nice copie.jpg" alt="">
+					</a>
+				</div>
+
+			
+
+				
+
+				
+	
+			</div><!-- gallery -->
+		</section>
+
+		<section id="Animation">
+			<h2>Animation
+				<a href="#top" class="topNav">↑</a></h2>
+			
+			<div>
+			<video src="video/Story_finale_kerala_dust.mp4" autoplay muted></video>
+			<figcaption id="caption"> Projet pour les Docks - Lausanne</figcaption> 
+			</div>
+				
+		</section>
+
+	</main>
+
+	<link href="lightbox/css/lightbox.css"rel="stylesheet">
+	<script src="lightbox/js/lightbox-plus-jquery.js"></script>
+</body>
+</html>
