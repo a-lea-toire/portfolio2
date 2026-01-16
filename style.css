@@ -108,8 +108,10 @@ img{
 	gap: 3em;
 }
 
-
-
+.gallery{
+	display: flex;
+	flex-direction: row;
+}
 
 #caption{
 	font-size: 1.4rem;
